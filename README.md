@@ -24,15 +24,6 @@ lista numerada
    1. teste3.5
 1. teste4
 
-lista demarcada
-
-*teste
-*teste
-*teste
-   *teste
-   *teste
-*teste
-
 lista de tarefas
 
 - [x] tarefa 1
